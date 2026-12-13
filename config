@@ -1,9 +1,5 @@
 [
   {
-    name: '酷咖2.2.apk',
-    url: 'https://github.com/amazonjdshop/APK2/raw/refs/heads/main/cocav-2.2.1209f.apk'
-  },
-  {
     name: 'HMTV桌面.apk',
     url: 'https://github.com/amazonjdshop/APK2/raw/refs/heads/main/HMTV桌面.apk'
   },
@@ -34,6 +30,10 @@
   {
     name: '爱壹帆_2.4.3.apk',
     url: 'https://github.com/amazonjdshop/APK2/raw/refs/heads/main/爱壹帆_2.4.3.apk'
+  },
+  {
+    name: '酷咖游戏_1.4.5.apk',
+    url: 'https://github.com/amazonjdshop/APK2/raw/refs/heads/main/酷咖游戏_1.4.5.apk'
   },
   {
     name: 'YouTube_2.15.006.apk',
