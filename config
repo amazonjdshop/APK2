@@ -32,6 +32,10 @@
     url: 'https://github.com/amazonjdshop/APK2/raw/refs/heads/main/爱壹帆_2.4.3.apk'
   },
   {
+    name: '酷咖2.2.1218.apk',
+    url: 'https://github.com/amazonjdshop/APK2/raw/refs/heads/main/cocav-2.2.1218.apk'
+  },
+  {
     name: '酷咖游戏_1.4.5.apk',
     url: 'https://github.com/amazonjdshop/APK2/raw/refs/heads/main/酷咖游戏_1.4.5.apk'
   },
